@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about Prempeh College's rich history, our mission, values, and the legacy that has shaped 75 years of academic excellence in Ghana.">
+    <title>About Us - Prempeh College</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#115e03',
+                        'primary-dark': '#02440d',
+                        accent: '#fbbf24',
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        html { scroll-behavior: smooth; }
+        .scroll-reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .scroll-reveal.revealed { opacity: 1; transform: translateY(0); }
+        .card-hover { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        .card-hover:hover { transform: translateY(-8px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-900">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 bg-primary shadow-lg transition-all duration-300">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center">
+                        <span class="text-primary font-bold text-xl">PC</span>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-white">Prempeh College</h1>
+                        <p class="text-xs text-gray-200">Suban Ne Nimdeɛ</p>
+                    </div>
+                </div>
+
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="../index.html" class="text-white hover:text-accent transition-colors font-medium">Home</a>
+                    <a href="about.html" class="text-accent transition-colors font-medium">About</a>
+                    <a href="academics.html" class="text-white hover:text-accent transition-colors font-medium">Academics</a>
+                    <a href="admissions.html" class="text-white hover:text-accent transition-colors font-medium">Admissions</a>
+                    <a href="student-life.html" class="text-white hover:text-accent transition-colors font-medium">Student Life</a>
+                    <a href="news.html" class="text-white hover:text-accent transition-colors font-medium">News</a>
+                    <a href="contact.html" class="bg-accent text-primary px-6 py-2 rounded-full font-semibold hover:bg-yellow-300 transition-all">Contact</a>
+                </div>
+
+                <button id="mobile-menu-btn" class="lg:hidden text-white focus:outline-none">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-primary-dark">
+            <div class="container mx-auto px-4 py-4 space-y-3">
+                <a href="../index.html" class="block text-white hover:text-accent transition-colors py-2 font-medium">Home</a>
+                <a href="about.html" class="block text-accent transition-colors py-2 font-medium">About</a>
+                <a href="academics.html" class="block text-white hover:text-accent transition-colors py-2 font-medium">Academics</a>
+                <a href="admissions.html" class="block text-white hover:text-accent transition-colors py-2 font-medium">Admissions</a>
+                <a href="student-life.html" class="block text-white hover:text-accent transition-colors py-2 font-medium">Student Life</a>
+                <a href="news.html" class="block text-white hover:text-accent transition-colors py-2 font-medium">News</a>
+                <a href="contact.html" class="block text-white hover:text-accent transition-colors py-2 font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="pt-32 pb-20 bg-gradient-to-br from-primary to-primary-dark text-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-5xl lg:text-6xl font-bold mb-6">About Prempeh College</h1>
+                <p class="text-xl text-gray-100">
+                    A preeminent academic center with a rich history of excellence, shaping leaders for over 75 years
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Values -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="max-w-4xl mx-auto text-center mb-16 scroll-reveal">
+                <span class="text-primary font-semibold uppercase tracking-wider text-sm">Our Foundation</span>
+                <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mt-3 mb-6">
+                    Mission & Core Values
+                </h2>
+                <p class="text-xl text-gray-600 leading-relaxed">
+                    Prempeh College stands as a preeminent academic center that has redrawn and redefined the boundaries of intellectual and creative thought since our founding. We are committed to developing well-rounded individuals who embody our motto:
+                </p>
+                <div class="mt-8 inline-block bg-primary/10 px-8 py-6 rounded-2xl">
+                    <p class="text-3xl font-bold text-primary mb-2">Suban Ne Nimdeɛ</p>
+                    <p class="text-lg text-gray-700 italic">Character and Knowledge</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+                <div class="card-hover bg-gradient-to-br from-primary to-primary-dark text-white rounded-3xl p-8 scroll-reveal">
+                    <div class="w-16 h-16 bg-accent rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-primary-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Academic Excellence</h3>
+                    <p class="text-gray-100 leading-relaxed">
+                        We strive to provide world-class education that prepares students for leadership in agriculture, mining, forestry, architecture, engineering, and technical fields, fulfilling our founding vision.
+                    </p>
+                </div>
+
+                <div class="card-hover bg-gradient-to-br from-accent to-yellow-500 text-primary-dark rounded-3xl p-8 scroll-reveal">
+                    <div class="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Character Development</h3>
+                    <p class="leading-relaxed">
+                        Rooted in Christian values through our Presbyterian and Methodist heritage, we emphasize moral education and character formation alongside academic achievement.
+                    </p>
+                </div>
+
+                <div class="card-hover bg-white border-2 border-primary rounded-3xl p-8 scroll-reveal">
+                    <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Cultural Heritage</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        We honor our Ashanti cultural traditions and the vision of Sir Osei Tutu Agyeman Prempeh II, maintaining a strong connection to our roots while preparing students for global citizenship.
+                    </p>
+                </div>
+
+                <div class="card-hover bg-white border-2 border-primary rounded-3xl p-8 scroll-reveal">
+                    <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Innovation & Leadership</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        From winning international robotics competitions to dominating academic challenges, we foster innovative thinking and leadership that makes a difference in Ghana and beyond.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Crest -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="scroll-reveal">
+                        <span class="text-primary font-semibold uppercase tracking-wider text-sm">Our Symbol</span>
+                        <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mt-3 mb-6">
+                            The Prempeh College Crest
+                        </h2>
+
+                        <div class="space-y-6">
+                            <div>
+                                <h3 class="text-2xl font-bold text-gray-900 mb-3">Design Description</h3>
+                                <p class="text-gray-600 leading-relaxed">
+                                    The school crest features a green and yellow shield with an indigenous Akan male stool in yellow color set against a green background, topped with a green cross. At the base is our motto "Suban Ne Nimdeɛ."
+                                </p>
+                            </div>
+
+                            <div class="bg-white rounded-2xl p-6 shadow-lg">
+                                <h4 class="text-xl font-bold text-gray-900 mb-4">Symbolism</h4>
+                                <div class="space-y-4">
+                                    <div class="flex items-start">
+                                        <div class="w-3 h-3 bg-primary rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                        <div>
+                                            <p class="font-semibold text-gray-900">The Shield</p>
+                                            <p class="text-gray-600">Represents defense and security, reflecting the attributes of the Ashanti Kingdom that have preserved it over three centuries.</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start">
+                                        <div class="w-3 h-3 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                        <div>
+                                            <p class="font-semibold text-gray-900">The Stool</p>
+                                            <p class="text-gray-600">An indigenous Akan male stool symbolizes cultural heritage and connection to Ashanti traditions, positioned centrally within the green background.</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start">
+                                        <div class="w-3 h-3 bg-primary rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                        <div>
+                                            <p class="font-semibold text-gray-900">The Cross</p>
+                                            <p class="text-gray-600">This Christian symbol reflects the Presbyterian and Methodist Church involvement in character development and moral education.</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start">
+                                        <div class="w-3 h-3 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                                        <div>
+                                            <p class="font-semibold text-gray-900">The Colors</p>
+                                            <p class="text-gray-600">Green and yellow represent national and cultural identity, with green conveying growth and stability, and yellow highlighting cultural importance.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="scroll-reveal">
+                        <div class="relative">
+                            <div class="absolute inset-0 bg-primary rounded-3xl transform rotate-3"></div>
+                            <div class="relative bg-white rounded-3xl p-12 shadow-2xl">
+                                <!-- Crest visualization -->
+                                <div class="aspect-square bg-gradient-to-br from-primary to-primary-dark rounded-2xl p-8 flex items-center justify-center">
+                                    <div class="text-center">
+                                        <div class="w-48 h-48 mx-auto mb-6 bg-accent rounded-full flex items-center justify-center">
+                                            <svg class="w-32 h-32 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                                                <path d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5zm0 18.5c-3.65-.9-6.5-4.37-6.5-8.5V8.3l6.5-3.11 6.5 3.11V12c0 4.13-2.85 7.6-6.5 8.5z"/>
+                                            </svg>
+                                        </div>
+                                        <div class="bg-white/20 backdrop-blur-sm rounded-xl px-6 py-4">
+                                            <p class="text-2xl font-bold text-white mb-2">Suban Ne Nimdeɛ</p>
+                                            <p class="text-sm text-gray-200">Character and Knowledge</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- History -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-16 scroll-reveal">
+                    <span class="text-primary font-semibold uppercase tracking-wider text-sm">Our Story</span>
+                    <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mt-3 mb-6">
+                        A Rich History of Excellence
+                    </h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        From our founding in 1949 to celebrating 75 years of outstanding leadership and service to society
+                    </p>
+                </div>
+
+                <!-- Timeline -->
+                <div class="relative">
+                    <!-- Vertical line -->
+                    <div class="absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-primary/20 hidden md:block"></div>
+
+                    <!-- Timeline items -->
+                    <div class="space-y-12">
+                        <!-- 1948 -->
+                        <div class="relative scroll-reveal">
+                            <div class="md:flex items-center">
+                                <div class="md:w-1/2 md:pr-12 md:text-right">
+                                    <div class="bg-white border-2 border-primary rounded-2xl p-6 shadow-lg">
+                                        <span class="inline-block bg-primary text-white px-4 py-2 rounded-full text-sm font-semibold mb-3">1948</span>
+                                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Architectural Design</h3>
+                                        <p class="text-gray-600 leading-relaxed">
+                                            British modernist architects Maxwell Fry and Jane Drew designed the campus, incorporating modernist refinements adapted to tropical settings—a pioneering approach to educational architecture in Africa.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="hidden md:flex items-center justify-center md:w-12 absolute left-1/2 transform -translate-x-1/2">
+                                    <div class="w-12 h-12 bg-primary rounded-full border-4 border-white shadow-lg flex items-center justify-center">
+                                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="md:w-1/2"></div>
+                            </div>
+                        </div>
+
+                        <!-- 1949 -->
+                        <div class="relative scroll-reveal">
+                            <div class="md:flex items-center">
+                                <div class="md:w-1/2"></div>
+                                <div class="hidden md:flex items-center justify-center md:w-12 absolute left-1/2 transform -translate-x-1/2">
+                                    <div class="w-12 h-12 bg-accent rounded-full border-4 border-white shadow-lg flex items-center justify-center">
+                                        <svg class="w-6 h-6 text-primary-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="md:w-1/2 md:pl-12">
+                                    <div class="bg-gradient-to-br from-accent to-yellow-500 text-primary-dark rounded-2xl p-6 shadow-lg">
+                                        <span class="inline-block bg-primary text-white px-4 py-2 rounded-full text-sm font-semibold mb-3">February 5, 1949</span>
+                                        <h3 class="text-2xl font-bold mb-3">Grand Opening</h3>
+                                        <p class="leading-relaxed mb-4">
+                                            The opening ceremony of Prempeh College was held, marking the beginning of a new era in Ghana's educational landscape. Major C. O. Butler, chief commissioner of Ashanti, emphasized the need to train men for positions in agriculture, mining, forestry, architecture, engineering, and technical fields.
+                                        </p>
+                                        <p class="text-sm font-semibold">
+                                            Founded through collaboration of the Asanteman traditional authority, British Colonial Government, Methodist Church Ghana, and Presbyterian Church of Ghana.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Naming -->
+                        <div class="relative scroll-reveal">
+                            <div class="md:flex items-center">
+                                <div class="md:w-1/2 md:pr-12 md:text-right">
+                                    <div class="bg-white border-2 border-primary rounded-2xl p-6 shadow-lg">
+                                        <span class="inline-block bg-primary text-white px-4 py-2 rounded-full text-sm font-semibold mb-3">Founding Vision</span>
+                                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Named After Royalty</h3>
+                                        <p class="text-gray-600 leading-relaxed">
+                                            The school was named after <strong>Sir Osei Tutu Agyeman Prempeh II</strong>, the King of Ashanti (Asantehene), who donated the land on which the school was built. The institution was designed to emulate Eton College in England, providing quality education to boys in the region.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="hidden md:flex items-center justify-center md:w-12 absolute left-1/2 transform -translate-x-1/2">
+                                    <div class="w-12 h-12 bg-primary rounded-full border-4 border-white shadow-lg flex items-center justify-center">
+                                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="md:w-1/2"></div>
+                            </div>
+                        </div>
+
+                        <!-- 2024 -->
+                        <div class="relative scroll-reveal">
+                            <div class="md:flex items-center">
+                                <div class="md:w-1/2"></div>
+                                <div class="hidden md:flex items-center justify-center md:w-12 absolute left-1/2 transform -translate-x-1/2">
+                                    <div class="w-12 h-12 bg-primary rounded-full border-4 border-white shadow-lg flex items-center justify-center">
+                                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="md:w-1/2 md:pl-12">
+                                    <div class="bg-gradient-to-br from-primary to-primary-dark text-white rounded-2xl p-6 shadow-lg">
+                                        <span class="inline-block bg-accent text-primary-dark px-4 py-2 rounded-full text-sm font-semibold mb-3">2024</span>
+                                        <h3 class="text-2xl font-bold mb-3">75 Years of Excellence</h3>
+                                        <p class="text-gray-100 leading-relaxed">
+                                            Prempeh College celebrates 75 years of outstanding leadership and service to society, having produced notable alumni who have contributed significantly to Ghana and beyond. Our legacy continues to grow stronger with each graduating class.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Legacy Section -->
+    <section class="py-20 bg-gradient-to-br from-primary to-primary-dark text-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="max-w-4xl mx-auto text-center scroll-reveal">
+                <h2 class="text-4xl lg:text-5xl font-bold mb-6">Our Educational Mission</h2>
+                <p class="text-xl text-gray-100 leading-relaxed mb-8">
+                    The original vision of Prempeh College focused on developing African leaders capable of filling professional and technical roles essential to the region's development. This mission continues to guide us as we prepare students for success in an increasingly complex and interconnected world.
+                </p>
+                <div class="grid md:grid-cols-3 gap-6 mt-12">
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
+                        <div class="text-4xl font-bold text-accent mb-2">75+</div>
+                        <div class="text-white">Years of Excellence</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
+                        <div class="text-4xl font-bold text-accent mb-2">1000s</div>
+                        <div class="text-white">Alumni Worldwide</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
+                        <div class="text-4xl font-bold text-accent mb-2">100%</div>
+                        <div class="text-white">Committed to Excellence</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                            <span class="text-white font-bold">PC</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Prempeh College</h4>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        A preeminent academic center providing quality education in Ghana since 1949.
+                    </p>
+                    <p class="text-sm text-gray-500 italic">"Suban Ne Nimdeɛ"</p>
+                </div>
+
+                <div>
+                    <h5 class="font-bold text-lg mb-4">Quick Links</h5>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-400 hover:text-accent transition-colors">About Us</a></li>
+                        <li><a href="academics.html" class="text-gray-400 hover:text-accent transition-colors">Academics</a></li>
+                        <li><a href="admissions.html" class="text-gray-400 hover:text-accent transition-colors">Admissions</a></li>
+                        <li><a href="student-life.html" class="text-gray-400 hover:text-accent transition-colors">Student Life</a></li>
+                        <li><a href="news.html" class="text-gray-400 hover:text-accent transition-colors">News</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="font-bold text-lg mb-4">Contact Us</h5>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-2 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            <span>P.O. Box 1993<br>Kumasi, Ashanti Region<br>Ghana</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                            <span>+233 20 463 1807</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="font-bold text-lg mb-4">Follow Us</h5>
+                    <div class="flex space-x-4">
+                        <a href="https://facebook.com/prempehcollegeamanfour" target="_blank" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="https://twitter.com/yaf_ghana" target="_blank" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                        <a href="https://instagram.com/yafghana" target="_blank" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2025 Prempeh College. All rights reserved.</p>
+                <p class="mt-2">Founded 1949 | Kumasi, Ashanti Region, Ghana</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Prempeh College's comprehensive academic programs including General Science, General Arts, Business, and Visual Arts with specialized courses and modern learning platforms.">
+    <title>Academics - Prempeh College</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#115e03',
+                        'primary-dark': '#02440d',
+                        accent: '#fbbf24',
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        html { scroll-behavior: smooth; }
+        .scroll-reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .scroll-reveal.revealed { opacity: 1; transform: translateY(0); }
+        .card-hover { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        .card-hover:hover { transform: translateY(-8px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-900">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 bg-primary shadow-lg transition-all duration-300">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center">
+                        <span class="text-primary font-bold text-xl">PC</span>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-white">Prempeh College</h1>
+                        <p class="text-xs text-gray-200">Suban Ne Nimdeɛ</p>
+                    </div>
+                </div>
+
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="../index.html" class="text-white hover:text-accent transition-colors font-medium">Home</a>
+                    <a href="about.html" class="text-white hover:text-accent transition-colors font-medium">About</a>
+                    <a href="academics.html" class="text-accent transition-colors font-medium">Academics</a>
+                    <a href="admissions.html" class="text-white hover:text-accent transition-colors font-medium">Admissions</a>
+                    <a href="student-life.html" class="text-white hover:text-accent transition-colors font-medium">Student Life</a>
+                    <a href="news.html" class="text-white hover:text-accent transition-colors font-medium">News</a>
+                    <a href="contact.html" class="bg-accent text-primary px-6 py-2 rounded-full font-semibold hover:bg-yellow-300 transition-all">Contact</a>
+                </div>
+
+                <button id="mobile-menu-btn" class="lg:hidden text-white focus:outline-none">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-primary-dark">
+            <div class="container mx-auto px-4 py-4 space-y-3">
+                <a href="../index.html" class="block text-white hover:text-accent transition-colors py-2 font-medium">Home</a>
+                <a href="about.html" class="block text-white hover:text-accent transition-colors py-2 font-medium">About</a>
+                <a href="academics.html" class="block text-accent transition-colors py-2 font-medium">Academics</a>
+                <a href="admissions.html" class="block text-white hover:text-accent transition-colors py-2 font-medium">Admissions</a>
+                <a href="student-life.html" class="block text-white hover:text-accent transition-colors py-2 font-medium">Student Life</a>
+                <a href="news.html" class="block text-white hover:text-accent transition-colors py-2 font-medium">News</a>
+                <a href="contact.html" class="block text-white hover:text-accent transition-colors py-2 font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="pt-32 pb-20 bg-gradient-to-br from-primary to-primary-dark text-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-5xl lg:text-6xl font-bold mb-6">Academic Excellence</h1>
+                <p class="text-xl text-gray-100">
+                    Comprehensive programs designed to develop critical thinking, innovation, and leadership in our students
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Programs Overview -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="max-w-4xl mx-auto text-center mb-16 scroll-reveal">
+                <span class="text-primary font-semibold uppercase tracking-wider text-sm">Our Curriculum</span>
+                <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mt-3 mb-6">
+                    Four Specialized Programs
+                </h2>
+                <p class="text-xl text-gray-600 leading-relaxed">
+                    Prempeh College offers diverse academic pathways tailored to develop students' talents and aspirations
+                </p>
+            </div>
+
+            <!-- Program Distribution -->
+            <div class="grid md:grid-cols-4 gap-6 max-w-6xl mx-auto mb-16">
+                <div class="card-hover bg-gradient-to-br from-primary to-primary-dark text-white rounded-3xl p-8 text-center scroll-reveal">
+                    <div class="text-5xl font-bold text-accent mb-2">52%</div>
+                    <h3 class="text-2xl font-bold mb-3">General Science</h3>
+                    <p class="text-gray-100">Preparing students for STEM fields and professional careers</p>
+                </div>
+
+                <div class="card-hover bg-gradient-to-br from-accent to-yellow-500 text-primary-dark rounded-3xl p-8 text-center scroll-reveal">
+                    <div class="text-5xl font-bold mb-2">24%</div>
+                    <h3 class="text-2xl font-bold mb-3">General Arts</h3>
+                    <p class="">Developing critical thinkers in humanities and social sciences</p>
+                </div>
+
+                <div class="card-hover bg-white border-2 border-primary rounded-3xl p-8 text-center scroll-reveal">
+                    <div class="text-5xl font-bold text-primary mb-2">14%</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Business</h3>
+                    <p class="text-gray-600">Building future entrepreneurs and business leaders</p>
+                </div>
+
+                <div class="card-hover bg-white border-2 border-accent rounded-3xl p-8 text-center scroll-reveal">
+                    <div class="text-5xl font-bold text-accent mb-2">10%</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Visual Arts</h3>
+                    <p class="text-gray-600">Fostering creativity and artistic expression</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Details -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <!-- General Science Program -->
+                <div class="grid lg:grid-cols-2 gap-12 items-center mb-20 scroll-reveal">
+                    <div>
+                        <span class="text-primary font-semibold uppercase tracking-wider text-sm">Program Overview</span>
+                        <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mt-3 mb-6">
+                            General Science Program
+                        </h2>
+                        <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                            Our General Science program prepares students for careers in engineering, medicine, environmental science, and technology. Students develop strong foundational knowledge in mathematics and sciences.
+                        </p>
+                        <div class="bg-white rounded-2xl p-6 shadow-lg">
+                            <h3 class="text-xl font-bold text-gray-900 mb-4">Core Subjects</h3>
+                            <div class="space-y-3">
+                                <div class="flex items-center">
+                                    <svg class="w-5 h-5 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Mathematics, Physics, Chemistry, Biology</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <svg class="w-5 h-5 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Elective: Computer Science, Technical Drawing</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <svg class="w-5 h-5 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">English Language, Social Studies</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-gradient-to-br from-primary to-primary-dark rounded-3xl p-8 text-white h-full flex items-center justify-center scroll-reveal">
+                        <div class="text-center">
+                            <svg class="w-24 h-24 mx-auto mb-6 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                            </svg>
+                            <h3 class="text-2xl font-bold mb-3">STEM Focus</h3>
+                            <p class="text-gray-100">Building the innovators and problem-solvers of tomorrow</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- General Arts Program -->
+                <div class="grid lg:grid-cols-2 gap-12 items-center mb-20 scroll-reveal">
+                    <div class="bg-gradient-to-br from-accent to-yellow-500 text-primary-dark rounded-3xl p-8 h-full flex items-center justify-center scroll-reveal order-last lg:order-first">
+                        <div class="text-center">
+                            <svg class="w-24 h-24 mx-auto mb-6 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C6.5 6.253 2 10.998 2 17.001m0 0c0 5.003 3.678 9.26 8.5 9.996m0-13c5.5 0 10-4.745 10-10.999M2 17.001h20M3.061 9.224a3.025 3.025 0 015.878.465 2.988 2.988 0 005.922 0 3.025 3.025 0 015.878-.465"></path>
+                            </svg>
+                            <h3 class="text-2xl font-bold mb-3">Humanities Excellence</h3>
+                            <p class="">Developing critical thinking through literature and history</p>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="text-primary font-semibold uppercase tracking-wider text-sm">Program Overview</span>
+                        <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mt-3 mb-6">
+                            General Arts Program
+                        </h2>
+                        <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                            The General Arts program emphasizes critical analysis, historical understanding, and cultural awareness. Students develop strong communication and research skills applicable to diverse careers.
+                        </p>
+                        <div class="bg-white rounded-2xl p-6 shadow-lg">
+                            <h3 class="text-xl font-bold text-gray-900 mb-4">Core Subjects</h3>
+                            <div class="space-y-3">
+                                <div class="flex items-center">
+                                    <svg class="w-5 h-5 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">English Language, Literature, History, Geography</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <svg class="w-5 h-5 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Economics, Government, French, Akan</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <svg class="w-5 h-5 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Mathematics (Core), Social Studies</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Business Program -->
+                <div class="grid lg:grid-cols-2 gap-12 items-center mb-20 scroll-reveal">
+                    <div>
+                        <span class="text-primary font-semibold uppercase tracking-wider text-sm">Program Overview</span>
+                        <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mt-3 mb-6">
+                            Business Program
+                        </h2>
+                        <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                            Our Business program equips students with entrepreneurial and management skills. Students gain practical knowledge in accounting, economics, and business management essential for commerce and entrepreneurship.
+                        </p>
+                        <div class="bg-white rounded-2xl p-6 shadow-lg">
+                            <h3 class="text-xl font-bold text-gray-900 mb-4">Core Subjects</h3>
+                            <div class="space-y-3">
+                                <div class="flex items-center">
+                                    <svg class="w-5 h-5 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Accounting, Economics, Business Management</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <svg class="w-5 h-5 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Marketing, Business Administration, Finance</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <svg class="w-5 h-5 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Mathematics, English Language, Social Studies</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-primary rounded-3xl p-8 text-white h-full flex items-center justify-center scroll-reveal">
+                        <div class="text-center">
+                            <svg class="w-24 h-24 mx-auto mb-6 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <h3 class="text-2xl font-bold mb-3">Enterprise Ready</h3>
+                            <p class="text-gray-100">Preparing entrepreneurs and business professionals</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visual Arts Program -->
+                <div class="grid lg:grid-cols-2 gap-12 items-center scroll-reveal">
+                    <div class="bg-gradient-to-br from-primary to-primary-dark rounded-3xl p-8 text-white h-full flex items-center justify-center scroll-reveal order-last lg:order-first">
+                        <div class="text-center">
+                            <svg class="w-24 h-24 mx-auto mb-6 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"></path>
+                            </svg>
+                            <h3 class="text-2xl font-bold mb-3">Creative Expression</h3>
+                            <p class="text-gray-100">Nurturing artistic talent and cultural expression</p>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="text-primary font-semibold uppercase tracking-wider text-sm">Program Overview</span>
+                        <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mt-3 mb-6">
+                            Visual Arts Program
+                        </h2>
+                        <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                            The Visual Arts program develops creative skills and artistic expression. Students explore various mediums and techniques, preparing them for careers in design, fine arts, and creative industries.
+                        </p>
+                        <div class="bg-white rounded-2xl p-6 shadow-lg">
+                            <h3 class="text-xl font-bold text-gray-900 mb-4">Core Subjects</h3>
+                            <div class="space-y-3">
+                                <div class="flex items-center">
+                                    <svg class="w-5 h-5 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Painting, Sculpture, Graphics, Design</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <svg class="w-5 h-5 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Art History, Cultural Studies, Crafts</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <svg class="w-5 h-5 text-accent mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">English Language, Social Studies, Mathematics</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- E-Learning Platform -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="scroll-reveal">
+                        <span class="text-primary font-semibold uppercase tracking-wider text-sm">Modern Learning</span>
+                        <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mt-3 mb-6">
+                            E-Learning Platform
+                        </h2>
+                        <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                            Prempeh College leverages modern technology to enhance student learning experiences. Our integrated e-learning platform provides students with access to digital resources, interactive lessons, and collaborative tools that support both in-class and remote learning.
+                        </p>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <svg class="w-6 h-6 text-accent mr-4 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <div>
+                                    <h3 class="text-lg font-bold text-gray-900">Digital Classrooms</h3>
+                                    <p class="text-gray-600">Interactive virtual learning spaces with real-time collaboration</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <svg class="w-6 h-6 text-accent mr-4 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <div>
+                                    <h3 class="text-lg font-bold text-gray-900">Resource Library</h3>
+                                    <p class="text-gray-600">Comprehensive digital materials including videos, notes, and exercises</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <svg class="w-6 h-6 text-accent mr-4 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <div>
+                                    <h3 class="text-lg font-bold text-gray-900">Assessment Tools</h3>
+                                    <p class="text-gray-600">Online quizzes and assignments for continuous learning evaluation</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="scroll-reveal">
+                        <div class="relative">
+                            <div class="absolute inset-0 bg-primary rounded-3xl transform rotate-3"></div>
+                            <div class="relative bg-white rounded-3xl p-12 shadow-2xl">
+                                <div class="aspect-square bg-gradient-to-br from-primary to-primary-dark rounded-2xl p-8 flex items-center justify-center">
+                                    <div class="text-center">
+                                        <svg class="w-32 h-32 text-accent mx-auto mb-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20m0 0l-.75 3L15 14m-4 6H5m14 0h5m-5.75-2.306a6.022 6.022 0 00-3.563-3.832 12.047 12.047 0 01-.24-8.862h5.306a6 6 0 110 12z"></path>
+                                        </svg>
+                                        <h3 class="text-2xl font-bold text-white">Technology Enabled Learning</h3>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Combinations -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="max-w-4xl mx-auto text-center mb-16 scroll-reveal">
+                <span class="text-primary font-semibold uppercase tracking-wider text-sm">Student Choice</span>
+                <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mt-3 mb-6">
+                    Course Combinations
+                </h2>
+                <p class="text-xl text-gray-600 leading-relaxed">
+                    Students can select course combinations that align with their interests and career aspirations
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+                <div class="card-hover bg-white rounded-3xl p-8 shadow-lg scroll-reveal">
+                    <div class="w-14 h-14 bg-primary rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">STEMM Routes</h3>
+                    <p class="text-gray-600 mb-4">Science with Mathematics, Physics, Chemistry, Biology, and Computer Science options</p>
+                </div>
+
+                <div class="card-hover bg-white rounded-3xl p-8 shadow-lg scroll-reveal">
+                    <div class="w-14 h-14 bg-accent rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-primary-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C6.5 6.253 2 10.998 2 17.001m0 0c0 5.003 3.678 9.26 8.5 9.996m0-13c5.5 0 10-4.745 10-10.999M2 17.001h20M3.061 9.224a3.025 3.025 0 015.878.465 2.988 2.988 0 005.922 0 3.025 3.025 0 015.878-.465"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Humanities Routes</h3>
+                    <p class="text-gray-600 mb-4">Language, History, Geography, Government, Economics, and French options</p>
+                </div>
+
+                <div class="card-hover bg-white rounded-3xl p-8 shadow-lg scroll-reveal">
+                    <div class="w-14 h-14 bg-primary rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Commerce Routes</h3>
+                    <p class="text-gray-600 mb-4">Business Mathematics, Accounting, Economics, and Management options</p>
+                </div>
+
+                <div class="card-hover bg-white rounded-3xl p-8 shadow-lg scroll-reveal">
+                    <div class="w-14 h-14 bg-accent rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-primary-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Visual Arts Routes</h3>
+                    <p class="text-gray-600 mb-4">Design, Painting, Sculpture, Graphics, and Art History options</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exam Reports Section -->
+    <section class="py-20 bg-gradient-to-br from-primary to-primary-dark text-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="max-w-4xl mx-auto text-center scroll-reveal">
+                <span class="text-accent font-semibold uppercase tracking-wider text-sm">Assessment & Progress</span>
+                <h2 class="text-4xl lg:text-5xl font-bold mb-6">Exam Reports & Academic Standards</h2>
+                <p class="text-xl text-gray-100 leading-relaxed mb-8">
+                    Comprehensive evaluation systems ensure students receive detailed feedback on their academic progress. Regular exams and continuous assessment track student development.
+                </p>
+                <div class="grid md:grid-cols-3 gap-6 mt-12">
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
+                        <div class="text-3xl font-bold text-accent mb-2">4x Year</div>
+                        <div class="text-white">Major Exam Sessions</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
+                        <div class="text-3xl font-bold text-accent mb-2">Monthly</div>
+                        <div class="text-white">Progress Reports</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
+                        <div class="text-3xl font-bold text-accent mb-2">100%</div>
+                        <div class="text-white">Student Tracking</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                            <span class="text-white font-bold">PC</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Prempeh College</h4>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        A preeminent academic center providing quality education in Ghana since 1949.
+                    </p>
+                    <p class="text-sm text-gray-500 italic">"Suban Ne Nimdeɛ"</p>
+                </div>
+
+                <div>
+                    <h5 class="font-bold text-lg mb-4">Quick Links</h5>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-400 hover:text-accent transition-colors">About Us</a></li>
+                        <li><a href="academics.html" class="text-gray-400 hover:text-accent transition-colors">Academics</a></li>
+                        <li><a href="admissions.html" class="text-gray-400 hover:text-accent transition-colors">Admissions</a></li>
+                        <li><a href="student-life.html" class="text-gray-400 hover:text-accent transition-colors">Student Life</a></li>
+                        <li><a href="news.html" class="text-gray-400 hover:text-accent transition-colors">News</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="font-bold text-lg mb-4">Contact Us</h5>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-2 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            <span>P.O. Box 1993<br>Kumasi, Ashanti Region<br>Ghana</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                            <span>+233 20 463 1807</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="font-bold text-lg mb-4">Follow Us</h5>
+                    <div class="flex space-x-4">
+                        <a href="https://facebook.com/prempehcollegeamanfour" target="_blank" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="https://twitter.com/yaf_ghana" target="_blank" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417a9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                        <a href="https://instagram.com/yafghana" target="_blank" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2025 Prempeh College. All rights reserved.</p>
+                <p class="mt-2">Founded 1949 | Kumasi, Ashanti Region, Ghana</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

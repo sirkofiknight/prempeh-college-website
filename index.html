@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Prempeh College - A preeminent academic center in Ghana, providing quality education since 1949. Home to NSMQ champions and robotics pioneers.">
+    <meta name="keywords" content="Prempeh College, Ghana education, Kumasi schools, NSMQ, robotics, academic excellence">
+    <title>Prempeh College - Excellence in Education Since 1949</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#115e03',
+                        'primary-dark': '#02440d',
+                        accent: '#fbbf24',
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Custom Styles -->
+    <style>
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Custom animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+
+        /* Delay utilities for staggered animations */
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        .delay-400 { animation-delay: 0.4s; }
+
+        /* Hero overlay gradient */
+        .hero-overlay {
+            background: linear-gradient(135deg, rgba(17, 94, 3, 0.95) 0%, rgba(2, 68, 13, 0.9) 100%);
+        }
+
+        /* Card hover effect */
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        /* Button ripple effect */
+        .btn-primary {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(17, 94, 3, 0.3);
+        }
+
+        /* Scroll reveal */
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .scroll-reveal.revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-900">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center">
+                        <span class="text-white font-bold text-xl">PC</span>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-white">Prempeh College</h1>
+                        <p class="text-xs text-gray-200">Suban Ne Nimdeɛ</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-white hover:text-accent transition-colors font-medium">Home</a>
+                    <a href="pages/about.html" class="text-white hover:text-accent transition-colors font-medium">About</a>
+                    <a href="pages/academics.html" class="text-white hover:text-accent transition-colors font-medium">Academics</a>
+                    <a href="pages/admissions.html" class="text-white hover:text-accent transition-colors font-medium">Admissions</a>
+                    <a href="pages/student-life.html" class="text-white hover:text-accent transition-colors font-medium">Student Life</a>
+                    <a href="pages/news.html" class="text-white hover:text-accent transition-colors font-medium">News</a>
+                    <a href="pages/contact.html" class="bg-accent text-primary px-6 py-2 rounded-full font-semibold hover:bg-yellow-300 transition-all">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden text-white focus:outline-none">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-primary-dark">
+            <div class="container mx-auto px-4 py-4 space-y-3">
+                <a href="index.html" class="block text-white hover:text-accent transition-colors py-2 font-medium">Home</a>
+                <a href="pages/about.html" class="block text-white hover:text-accent transition-colors py-2 font-medium">About</a>
+                <a href="pages/academics.html" class="block text-white hover:text-accent transition-colors py-2 font-medium">Academics</a>
+                <a href="pages/admissions.html" class="block text-white hover:text-accent transition-colors py-2 font-medium">Admissions</a>
+                <a href="pages/student-life.html" class="block text-white hover:text-accent transition-colors py-2 font-medium">Student Life</a>
+                <a href="pages/news.html" class="block text-white hover:text-accent transition-colors py-2 font-medium">News</a>
+                <a href="pages/contact.html" class="block text-white hover:text-accent transition-colors py-2 font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-primary to-primary-dark overflow-hidden">
+        <!-- Animated background pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 left-0 w-96 h-96 bg-white rounded-full mix-blend-multiply filter blur-3xl animate-pulse"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-accent rounded-full mix-blend-multiply filter blur-3xl animate-pulse delay-200"></div>
+        </div>
+
+        <div class="container mx-auto px-4 lg:px-8 py-32 relative z-10">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-5xl lg:text-7xl font-bold text-white mb-6 animate-fade-in-up">
+                    Excellence in Education<br>Since <span class="text-accent">1949</span>
+                </h2>
+                <p class="text-xl lg:text-2xl text-gray-100 mb-8 animate-fade-in-up delay-100">
+                    A preeminent academic center redefining the boundaries of intellectual and creative thought
+                </p>
+                <p class="text-lg text-gray-200 mb-12 animate-fade-in-up delay-200 italic">
+                    "Suban Ne Nimdeɛ" - Character and Knowledge
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up delay-300">
+                    <a href="pages/admissions.html" class="btn-primary bg-accent text-primary px-8 py-4 rounded-full text-lg font-semibold inline-block">
+                        Apply Now
+                    </a>
+                    <a href="pages/about.html" class="bg-white/10 backdrop-blur-sm text-white px-8 py-4 rounded-full text-lg font-semibold inline-block hover:bg-white/20 transition-all border-2 border-white/30">
+                        Learn More
+                    </a>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-20 animate-fade-in-up delay-400">
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
+                        <div class="text-4xl font-bold text-accent mb-2">75+</div>
+                        <div class="text-white text-sm">Years of Excellence</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
+                        <div class="text-4xl font-bold text-accent mb-2">5x</div>
+                        <div class="text-white text-sm">NSMQ Champions</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
+                        <div class="text-4xl font-bold text-accent mb-2">1st</div>
+                        <div class="text-white text-sm">Robofest Africa</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
+                        <div class="text-4xl font-bold text-accent mb-2">4</div>
+                        <div class="text-white text-sm">Academic Programs</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="scroll-reveal">
+                    <span class="text-primary font-semibold uppercase tracking-wider text-sm">Our Legacy</span>
+                    <h3 class="text-4xl lg:text-5xl font-bold text-gray-900 mt-3 mb-6">
+                        A Rich History of Academic Excellence
+                    </h3>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                        Established in 1949, Prempeh College was founded through a collaborative effort involving the Asanteman traditional authority, the British Colonial Government, and the Methodist and Presbyterian Churches of Ghana.
+                    </p>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                        Named after Sir Osei Tutu Agyeman Prempeh II, the Asantehene who donated the land, our institution was designed by renowned British modernist architects Maxwell Fry and Jane Drew to provide world-class education in Ghana.
+                    </p>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-8">
+                        Today, we celebrate 75 years of outstanding leadership and service to society, having produced notable alumni who have contributed significantly to Ghana and beyond.
+                    </p>
+                    <a href="pages/about.html" class="inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-colors group">
+                        Discover Our History
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="scroll-reveal">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-primary rounded-3xl transform rotate-3"></div>
+                        <div class="relative bg-gray-100 rounded-3xl p-8 shadow-2xl">
+                            <div class="aspect-square bg-gradient-to-br from-primary to-primary-dark rounded-2xl flex items-center justify-center">
+                                <div class="text-center text-white p-8">
+                                    <div class="text-6xl font-bold mb-4">1949</div>
+                                    <div class="text-2xl font-semibold mb-2">Founded</div>
+                                    <div class="text-sm opacity-90">Kumasi, Ashanti Region</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Programs -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="text-center mb-16 scroll-reveal">
+                <span class="text-primary font-semibold uppercase tracking-wider text-sm">Academic Excellence</span>
+                <h3 class="text-4xl lg:text-5xl font-bold text-gray-900 mt-3 mb-4">
+                    Programs of Study
+                </h3>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    Choose from our diverse range of academic programs designed to prepare students for success
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- General Science -->
+                <div class="card-hover bg-white rounded-2xl p-8 shadow-lg scroll-reveal">
+                    <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-2xl font-bold text-gray-900 mb-3">General Science</h4>
+                    <p class="text-gray-600 mb-4">Core sciences including Physics, Chemistry, Biology, and Mathematics</p>
+                    <div class="flex items-center text-primary font-semibold">
+                        <span class="text-3xl mr-2">52%</span>
+                        <span class="text-sm">of students</span>
+                    </div>
+                </div>
+
+                <!-- General Arts -->
+                <div class="card-hover bg-white rounded-2xl p-8 shadow-lg scroll-reveal delay-100">
+                    <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-2xl font-bold text-gray-900 mb-3">General Arts</h4>
+                    <p class="text-gray-600 mb-4">Humanities including Literature, History, Government, and Languages</p>
+                    <div class="flex items-center text-primary font-semibold">
+                        <span class="text-3xl mr-2">24%</span>
+                        <span class="text-sm">of students</span>
+                    </div>
+                </div>
+
+                <!-- Business -->
+                <div class="card-hover bg-white rounded-2xl p-8 shadow-lg scroll-reveal delay-200">
+                    <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-2xl font-bold text-gray-900 mb-3">Business</h4>
+                    <p class="text-gray-600 mb-4">Business studies, Economics, Accounting, and Management</p>
+                    <div class="flex items-center text-primary font-semibold">
+                        <span class="text-3xl mr-2">14%</span>
+                        <span class="text-sm">of students</span>
+                    </div>
+                </div>
+
+                <!-- Visual Arts -->
+                <div class="card-hover bg-white rounded-2xl p-8 shadow-lg scroll-reveal delay-300">
+                    <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-2xl font-bold text-gray-900 mb-3">Visual Arts</h4>
+                    <p class="text-gray-600 mb-4">Creative arts including Graphic Design, Painting, and Sculpture</p>
+                    <div class="flex items-center text-primary font-semibold">
+                        <span class="text-3xl mr-2">10%</span>
+                        <span class="text-sm">of students</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="pages/academics.html" class="btn-primary bg-primary text-white px-8 py-4 rounded-full text-lg font-semibold inline-block">
+                    Explore Academic Programs
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="text-center mb-16 scroll-reveal">
+                <span class="text-primary font-semibold uppercase tracking-wider text-sm">Our Achievements</span>
+                <h3 class="text-4xl lg:text-5xl font-bold text-gray-900 mt-3 mb-4">
+                    Leading the Way in Innovation
+                </h3>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    From national championships to international recognition, our students continue to excel
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- NSMQ Achievement -->
+                <div class="card-hover bg-gradient-to-br from-primary to-primary-dark rounded-3xl p-8 lg:p-12 text-white scroll-reveal">
+                    <div class="inline-block bg-accent text-primary px-4 py-2 rounded-full text-sm font-semibold mb-6">
+                        5-Time Champions
+                    </div>
+                    <h4 class="text-3xl lg:text-4xl font-bold mb-4">National Science & Maths Quiz</h4>
+                    <p class="text-gray-100 mb-6 text-lg leading-relaxed">
+                        Prempeh College has won the prestigious NSMQ five times (1994, 1996, 2015, 2017, 2021), showcasing our commitment to excellence in science and mathematics education.
+                    </p>
+                    <div class="flex flex-wrap gap-3 mb-6">
+                        <span class="bg-white/20 px-4 py-2 rounded-full text-sm">1994</span>
+                        <span class="bg-white/20 px-4 py-2 rounded-full text-sm">1996</span>
+                        <span class="bg-white/20 px-4 py-2 rounded-full text-sm">2015</span>
+                        <span class="bg-white/20 px-4 py-2 rounded-full text-sm">2017</span>
+                        <span class="bg-accent/90 text-primary px-4 py-2 rounded-full text-sm font-semibold">2021</span>
+                    </div>
+                    <a href="pages/student-life.html#nsmq" class="inline-flex items-center text-accent font-semibold hover:text-yellow-300 transition-colors group">
+                        Learn More About Our Team
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Robotics Achievement -->
+                <div class="card-hover bg-gradient-to-br from-accent to-yellow-500 rounded-3xl p-8 lg:p-12 text-primary-dark scroll-reveal delay-100">
+                    <div class="inline-block bg-primary text-white px-4 py-2 rounded-full text-sm font-semibold mb-6">
+                        First in Africa
+                    </div>
+                    <h4 class="text-3xl lg:text-4xl font-bold mb-4">World Robofest Champions</h4>
+                    <p class="text-primary-dark mb-6 text-lg leading-relaxed">
+                        In 2016, Prempeh College became the first secondary institution in Ghana and Africa to win the World Robofest, defeating giants from China, Japan, and other industrialized countries.
+                    </p>
+                    <div class="bg-white/50 rounded-2xl p-6 mb-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="font-semibold">Toyota Innovation Award</span>
+                            <span class="text-2xl">🏆</span>
+                        </div>
+                        <p class="text-sm text-primary-dark/80">Only African school to win this prestigious award</p>
+                    </div>
+                    <a href="pages/student-life.html#robotics" class="inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-colors group">
+                        Discover Our Robotics Program
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest News -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="flex justify-between items-end mb-12 scroll-reveal">
+                <div>
+                    <span class="text-primary font-semibold uppercase tracking-wider text-sm">Stay Updated</span>
+                    <h3 class="text-4xl lg:text-5xl font-bold text-gray-900 mt-3">Latest News</h3>
+                </div>
+                <a href="pages/news.html" class="hidden md:inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-colors group">
+                    View All News
+                    <svg class="w-5 h-5 ml-2 group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- News Article 1 -->
+                <article class="card-hover bg-white rounded-2xl overflow-hidden shadow-lg scroll-reveal">
+                    <div class="h-48 bg-gradient-to-br from-primary to-primary-dark"></div>
+                    <div class="p-6">
+                        <div class="text-sm text-gray-500 mb-2">November 27, 2025</div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-3 line-clamp-2">
+                            Prempeh College Introduces New Teachers at Emergency Staff Meeting
+                        </h4>
+                        <p class="text-gray-600 mb-4 line-clamp-3">
+                            The school held an emergency staff meeting on November 25, 2025, to prepare for its 76th Speech and Prize-Giving Day...
+                        </p>
+                        <a href="pages/news.html" class="inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-colors group">
+                            Read More
+                            <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- News Article 2 -->
+                <article class="card-hover bg-white rounded-2xl overflow-hidden shadow-lg scroll-reveal delay-100">
+                    <div class="h-48 bg-gradient-to-br from-accent to-yellow-500"></div>
+                    <div class="p-6">
+                        <div class="text-sm text-gray-500 mb-2">September 6, 2025</div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-3 line-clamp-2">
+                            North American Alumni to Build 300-Bed Dormitory
+                        </h4>
+                        <p class="text-gray-600 mb-4 line-clamp-3">
+                            Amanfoɔ North America marks its 10th anniversary by launching fundraising for the ANAPEF House, a modern 300-bed dormitory...
+                        </p>
+                        <a href="pages/news.html" class="inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-colors group">
+                            Read More
+                            <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- News Article 3 -->
+                <article class="card-hover bg-white rounded-2xl overflow-hidden shadow-lg scroll-reveal delay-200">
+                    <div class="h-48 bg-gradient-to-br from-green-600 to-emerald-700"></div>
+                    <div class="p-6">
+                        <div class="text-sm text-gray-500 mb-2">August 24, 2025</div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-3 line-clamp-2">
+                            Ishmael Edusei Wins Senior College Prefect Election
+                        </h4>
+                        <p class="text-gray-600 mb-4 line-clamp-3">
+                            Master Ishmael Edusei from 2 Science 17 won the senior college prefect election with 443 votes, representing 38.03% of ballots...
+                        </p>
+                        <a href="pages/news.html" class="inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-colors group">
+                            Read More
+                            <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="text-center mt-8 md:hidden">
+                <a href="pages/news.html" class="inline-flex items-center text-primary font-semibold hover:text-primary-dark transition-colors">
+                    View All News
+                    <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-br from-primary to-primary-dark relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-white rounded-full mix-blend-multiply filter blur-3xl"></div>
+            <div class="absolute bottom-0 left-0 w-96 h-96 bg-accent rounded-full mix-blend-multiply filter blur-3xl"></div>
+        </div>
+
+        <div class="container mx-auto px-4 lg:px-8 relative z-10">
+            <div class="max-w-4xl mx-auto text-center scroll-reveal">
+                <h3 class="text-4xl lg:text-5xl font-bold text-white mb-6">
+                    Ready to Join Our Legacy?
+                </h3>
+                <p class="text-xl text-gray-100 mb-8">
+                    Begin your journey toward academic excellence and personal growth at Prempeh College
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="pages/admissions.html" class="btn-primary bg-accent text-primary px-8 py-4 rounded-full text-lg font-semibold inline-block">
+                        Start Your Application
+                    </a>
+                    <a href="pages/contact.html" class="bg-white/10 backdrop-blur-sm text-white px-8 py-4 rounded-full text-lg font-semibold inline-block hover:bg-white/20 transition-all border-2 border-white/30">
+                        Contact Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <!-- About -->
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                            <span class="text-white font-bold">PC</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Prempeh College</h4>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        A preeminent academic center providing quality education in Ghana since 1949.
+                    </p>
+                    <p class="text-sm text-gray-500 italic">"Suban Ne Nimdeɛ"</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h5 class="font-bold text-lg mb-4">Quick Links</h5>
+                    <ul class="space-y-2">
+                        <li><a href="pages/about.html" class="text-gray-400 hover:text-accent transition-colors">About Us</a></li>
+                        <li><a href="pages/academics.html" class="text-gray-400 hover:text-accent transition-colors">Academics</a></li>
+                        <li><a href="pages/admissions.html" class="text-gray-400 hover:text-accent transition-colors">Admissions</a></li>
+                        <li><a href="pages/student-life.html" class="text-gray-400 hover:text-accent transition-colors">Student Life</a></li>
+                        <li><a href="pages/news.html" class="text-gray-400 hover:text-accent transition-colors">News</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h5 class="font-bold text-lg mb-4">Contact Us</h5>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-2 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            <span>P.O. Box 1993<br>Kumasi, Ashanti Region<br>Ghana</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                            <span>+233 20 463 1807</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Social Media -->
+                <div>
+                    <h5 class="font-bold text-lg mb-4">Follow Us</h5>
+                    <div class="flex space-x-4">
+                        <a href="https://facebook.com/prempehcollegeamanfour" target="_blank" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="https://twitter.com/yaf_ghana" target="_blank" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                        <a href="https://instagram.com/yafghana" target="_blank" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="mt-6">
+                        <a href="pages/contact.html" class="inline-block bg-primary text-white px-6 py-3 rounded-full font-semibold hover:bg-primary-dark transition-colors">
+                            Get In Touch
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2025 Prempeh College. All rights reserved.</p>
+                <p class="mt-2">Founded 1949 | Kumasi, Ashanti Region, Ghana</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
